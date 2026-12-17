@@ -1,7 +1,7 @@
 # Seismic Reporter — Enterprise RAG with Evaluation & Failure Analysis
 
 [![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://seismic-reporter.streamlit.app/)
-[![CI](https://github.com/Anamijames/Seismic-Reporter-Agentic-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Anamijames/Seismic-Reporter-Agentic-AI/actions/workflows/ci.yml)
+[![CI](https://github.com/Anamijames/Seismic-Reporter-Enterprise-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/Anamijames/Seismic-Reporter-Enterprise-RAG/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
 > **Live demo:** [seismic-reporter.streamlit.app](https://seismic-reporter.streamlit.app/)
